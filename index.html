@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cat Speak – Học ngoại ngữ trực tuyến</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="font-inter text-gray-900">
+    <!-- Header / Navbar -->
+    <header class="flex justify-between items-center py-[40px] px-[60px]">
+      <img src="assets/logo.png" alt="Cat Speak logo" class="h-11" />
+
+      <div class="flex gap-[50px] items-center">
+        <nav
+          class="text-[22px] flex justify-between items-center rounded-full overflow-hidden bg-gradient-to-b from-[#FAC63C] to-[#A21A28] w-[982px] h-[72px] px-[100px]"
+        >
+          <a href="#" class="flex items-center gap-2 font-semibold text-white">
+            Cộng đồng <i class="fa-solid fa-chevron-down text-base"></i>
+          </a>
+          <a href="#" class="flex items-center font-semibold text-white">
+            Cat Speak
+          </a>
+          <a href="#" class="flex items-center gap-2 font-semibold text-white">
+            Giỏ hàng <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+          <a href="#" class="flex items-center font-semibold text-white">
+            Kết nối
+          </a>
+        </nav>
+
+        <!-- Language Selector -->
+        <div class="relative">
+          <select
+            class="bg-transparent text-[#FFB400] font-bold text-[24px] px-4 pr-10 py-2 rounded-full appearance-none outline-none"
+          >
+            <option>Tiếng Việt</option>
+            <option>English</option>
+            <option>中文</option>
+          </select>
+          <span
+            class="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#FFB400] pointer-events-none"
+          >
+            <i class="fa-solid fa-chevron-down"></i>
+          </span>
+        </div>
+
+        <button
+          class="bg-[#990011] text-white font-semibold py-3 px-8 rounded-full"
+        >
+          Get Started
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      class="mb-[60px] relative grid md:grid-cols-2 gap-[60px] mx-[40px] p-[40px] pb-[120px] rounded-3xl bg-gradient-to-t from-[#FAC63C] to-[#A21A28] overflow-visible items-stretch shadow-xl"
+    >
+      <!-- Left Image -->
+      <div class="relative w-full rounded-3xl overflow-hidden shadow-xl">
+        <div class="absolute inset-0">
+          <img
+            src="assets/hero.jpg"
+            alt="Language learning"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <!-- Buttons -->
+        <div class="absolute bottom-6 right-10 flex gap-4">
+          <button
+            class="pb-1 w-[210px] h-[50px] bg-[#FFB400]/25 border border-[#FFB400]/40 text-white text-2xl font-bold rounded-full flex items-center justify-center shadow-3xl backdrop-blur-md"
+          >
+            Đăng nhập
+          </button>
+          <button
+            class="pb-1 w-[210px] h-[50px] bg-[#FFB400] text-white text-2xl font-bold rounded-full flex items-center justify-center shadow-3xl"
+          >
+            Đăng ký
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Content -->
+      <div
+        class="flex flex-col justify-center text-white border-[2px] rounded-3xl pl-[80px] pr-[240px] pt-[80px] pb-[120px] shadow-xl"
+      >
+        <h1 class="text-[50px] leading-[68px] font-bold text-[#FFB400] mb-5">
+          Một cách tiếp cận độc đáo để học ngoại ngữ trực tuyến
+        </h1>
+        <p class="text-lg leading-[36px]">
+          Học theo sở thích và nhu cầu của riêng bạn, bất cứ khi nào bạn muốn.
+        </p>
+      </div>
+
+      <!-- Hero Languages -->
+      <div
+        class="absolute left-[40px] bottom-0 transform translate-y-1/2 flex gap-6"
+      >
+        <!-- Vietnamese Card -->
+        <div
+          class="w-[300px] h-[150px] bg-white rounded-xl shadow-xl flex gap-[24px] items-center justify-center p-4"
+        >
+          <div
+            class="w-[75px] h-[75px] border rounded-full overflow-hidden mb-3"
+          >
+            <img
+              src="https://flagcdn.com/w320/vn.png"
+              alt="Vietnam"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <span class="font-bold text-gray-900 text-3xl">Tiếng Việt</span>
+        </div>
+
+        <!-- Chinese Card -->
+        <div
+          class="w-[300px] h-[150px] bg-white rounded-xl shadow-xl flex gap-[24px] items-center justify-center p-4"
+        >
+          <div
+            class="w-[75px] h-[75px] border rounded-full overflow-hidden mb-3"
+          >
+            <img
+              src="https://flagcdn.com/w320/cn.png"
+              alt="China"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <span class="font-bold text-gray-900 text-3xl whitespace-nowrap"
+            >Tiếng Trung</span
+          >
+        </div>
+
+        <!-- English Card -->
+        <div
+          class="w-[300px] h-[150px] bg-white rounded-xl shadow-xl flex gap-[24px] items-center justify-center p-4"
+        >
+          <div
+            class="w-[75px] h-[75px] border rounded-full overflow-hidden mb-3"
+          >
+            <img
+              src="https://flagcdn.com/w320/gb.png"
+              alt="UK"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <span class="font-bold text-gray-900 text-3xl">Tiếng Anh</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="pt-[78px] relative overflow-visible mb-[100px]">
+      <!-- Section Titles -->
+      <h3 class="text-[#B0B0C0] text-lg uppercase font-bold text-center">
+        Tại sao chọn chúng tôi?
+      </h3>
+      <h2 class="text-[52px] mb-8 font-bold text-center">Giá trị của Cath</h2>
+
+      <!-- Floating Question Mark Icon -->
+      <div
+        class="absolute top-[120px] right-[20px] w-[70px] h-[70px] rounded-full bg-[#990011] border-[2px] border-white/70 flex items-center justify-center text-white text-[38px] font-bold shadow-xl z-[50]"
+      >
+        ?
+      </div>
+
+      <!-- Wrapper for Cards + Image -->
+      <div class="mx-[40px] relative z-[20]">
+        <div
+          class="relative flex flex-col lg:flex-row items-center gap-12 rounded-3xl bg-gradient-to-b from-[#FAC63C] to-[#A21A28] p-[40px] overflow-visible"
+        >
+          <!-- Decorative Transparent Containers -->
+          <div class="absolute inset-0 pointer-events-none">
+            <!-- Container 1 -->
+            <div
+              class="absolute top-[80px] left-[250px] w-[550px] h-[410px] border-[2px] border-white rounded-3xl backdrop-blur-[2px]"
+            ></div>
+
+            <!-- Container 2 -->
+            <div
+              class="absolute top-[40px] right-[40px] w-[1200px] h-[170px] border-[2px] border-white rounded-3xl"
+            ></div>
+
+            <!-- Container 3 -->
+            <div
+              class="absolute bottom-[40px] right-[40px] w-[670px] h-[370px] border-[2px] border-white rounded-3xl"
+            ></div>
+          </div>
+          <!-- Grid of Dots -->
+          <div
+            class="absolute top-[90px] left-[500px] -translate-x-1/2 grid grid-cols-4 grid-rows-4 gap-[20px]"
+          >
+            <!-- Repeat 16 times -->
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+            <span
+              class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+            ></span>
+          </div>
+          <!-- Orange Circle (bleeding outside section, organic painty scatter) -->
+          <div
+            class="absolute bottom-[-120px] left-[1200px] -translate-x-1/2 w-[700px] h-[700px] rounded-full border-[4px] border-[#FBA17E]/70 blur-[1px] opacity-90 z-[5] pointer-events-none mix-blend-screen"
+          >
+            <!-- Dots clustered but scattered around bottom-left -->
+            <span
+              class="absolute w-[38px] h-[38px] bg-[#FFD966] rounded-full top-[40%] left-[-20px] blur-[3px] opacity-95"
+            ></span>
+            <span
+              class="absolute w-[30px] h-[30px] bg-[#FFD966] rounded-full top-[20%] left-[40px] blur-[4px] opacity-90"
+            ></span>
+            <span
+              class="absolute w-[24px] h-[24px] bg-[#FFD966] rounded-full top-[50%] left-[-15px] blur-[2px] opacity-85"
+            ></span>
+            <span
+              class="absolute w-[32px] h-[32px] bg-[#FFD966] rounded-full top-[60%] left-[-80px] blur-[4px] opacity-80"
+            ></span>
+            <span
+              class="absolute w-[45px] h-[45px] bg-[#FFD966] rounded-full top-[80%] left-[70px] blur-[3px] opacity-85"
+            ></span>
+
+            <!-- Outside the circle -->
+            <span
+              class="absolute w-[45px] h-[45px] bg-[#FFD966] rounded-full top-[90%] left-[-100px] blur-[6px] opacity-65"
+            ></span>
+            <span
+              class="absolute w-[28px] h-[28px] bg-[#FFD966] rounded-full top-[670px] left-[33%] blur-[5px] opacity-70"
+            ></span>
+
+            <!-- Inner/offset ones -->
+            <span
+              class="absolute w-[26px] h-[26px] bg-[#FFD966] rounded-full top-[600px] left-[80%] blur-[4px] opacity-80"
+            ></span>
+            <span
+              class="absolute w-[34px] h-[34px] bg-[#FFD966] rounded-full top-[70%] left-[80%] blur-[3px] opacity-85"
+            ></span>
+          </div>
+
+          <!-- Left Side: Value Cards -->
+          <div class="flex-1 flex justify-center">
+            <div class="flex gap-[60px]">
+              <!-- Two vertical cards on the left -->
+              <div class="flex flex-col gap-[60px]">
+                <!-- Card 1 -->
+                <div
+                  class="relative bg-white text-[#4B4B4B] p-4 rounded-xl shadow-lg w-[270px] h-[250px] flex flex-col hover:shadow-[0_0_25px_rgba(154,153,243,0.4)] transition-all duration-300"
+                >
+                  <!-- Icon Stack (lowered + crisp) -->
+                  <div
+                    class="absolute top-[40px] right-[32px] w-[65px] h-[65px]"
+                  >
+                    <!-- Shadow Layer -->
+                    <i
+                      class="fa-solid fa-book-open text-[65px] text-[#9A99F3] opacity-40 absolute translate-x-[-5px] translate-y-[-5px]"
+                    ></i>
+                    <!-- Main Layer -->
+                    <i
+                      class="fa-solid fa-book-open text-[65px] text-[#9A99F3] drop-shadow-[0_0_10px_rgba(154,153,243,0.6)] relative"
+                    ></i>
+                  </div>
+
+                  <h3
+                    class="font-bold text-2xl text-[#A21A28] mb-[14px] leading-[36px] w-[160px]"
+                  >
+                    Tài liệu và Công nghệ
+                  </h3>
+                  <p
+                    class="font-semibold text-[18px] text-[#676781] leading-[34px]"
+                  >
+                    Trải nghiệm học với AI và cộng đồng platform ngôn ngữ chuyên
+                    biệt.
+                  </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                  class="relative bg-white text-[#4B4B4B] p-4 rounded-xl shadow-lg w-[270px] h-[250px] flex flex-col hover:shadow-[0_0_25px_rgba(167,202,255,0.4)] transition-all duration-300"
+                >
+                  <div
+                    class="absolute top-[40px] right-[32px] w-[65px] h-[65px]"
+                  >
+                    <!-- Shadow -->
+                    <i
+                      class="fa-solid fa-gamepad text-[65px] text-[#A7CAFF] opacity-40 absolute translate-x-[-5px] translate-y-[-5px]"
+                    ></i>
+                    <!-- Main -->
+                    <i
+                      class="fa-solid fa-gamepad text-[65px] text-[#A7CAFF] drop-shadow-[0_0_10px_rgba(167,202,255,0.6)] relative"
+                    ></i>
+                  </div>
+
+                  <h3
+                    class="font-bold text-2xl text-[#A21A28] mb-[14px] leading-[36px] w-[160px]"
+                  >
+                    Cá nhân hoá Trải nghiệm
+                  </h3>
+                  <p
+                    class="font-semibold text-[18px] text-[#676781] leading-[34px]"
+                  >
+                    Game và hệ thống kết nối theo từng cấp độ và nhu cầu học tập
+                    khác nhau để phù hợp với cá nhân.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Third card, vertically centered beside the first two -->
+              <div class="flex items-center">
+                <div
+                  class="relative bg-white text-[#4B4B4B] p-4 rounded-xl shadow-lg w-[270px] h-[250px] flex flex-col hover:shadow-[0_0_25px_rgba(255,201,180,0.4)] transition-all duration-300"
+                >
+                  <div
+                    class="absolute top-[40px] right-[32px] w-[65px] h-[65px]"
+                  >
+                    <!-- Shadow -->
+                    <i
+                      class="fa-solid fa-earth-americas text-[65px] text-[#FFC9B4] opacity-40 absolute translate-x-[-5px] translate-y-[-5px]"
+                    ></i>
+                    <!-- Main -->
+                    <i
+                      class="fa-solid fa-earth-americas text-[65px] text-[#FFC9B4] drop-shadow-[0_0_10px_rgba(255,201,180,0.6)] relative"
+                    ></i>
+                  </div>
+
+                  <h3
+                    class="font-bold text-2xl text-[#A21A28] mb-[14px] leading-[36px] w-[160px]"
+                  >
+                    Kết nối Toàn cầu
+                  </h3>
+                  <p
+                    class="font-semibold text-[18px] text-[#676781] leading-[34px]"
+                  >
+                    Học viên từ khắp nơi trên thế giới. Cơ hội luyện nói không
+                    giới hạn, kết nối với bạn học và giáo viên.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side: Image -->
+          <div
+            class="flex-1 flex justify-center items-center h-[520px] relative"
+          >
+            <!-- Background Stack (depth layers) -->
+            <div
+              class="absolute w-[560px] h-[360px] bg-[#1D0245] rounded-xl opacity-70 blur-sm rotate-[-12deg] translate-x-[-70px] translate-y-[30px]"
+            ></div>
+            <div
+              class="absolute w-[560px] h-[360px] bg-[#1D0245] rounded-xl opacity-50 blur-sm rotate-[-6deg] translate-x-[-40px] translate-y-[15px]"
+            ></div>
+
+            <!-- Main Image (Purple Map) -->
+            <img
+              src="https://happywall-img-gallery.imgix.net/68221/world_map_in_purple_limited.jpg"
+              alt="Giá trị của Cath"
+              class="rounded-xl shadow-2xl max-w-2xl w-[600px] h-[380px] object-cover transform rotate-[6deg] hover:rotate-[3deg] transition-all duration-500 drop-shadow-[0_0_50px_rgba(29,2,69,0.6)] translate-x-[-40px]"
+            />
+
+            <!-- Glow Ring -->
+            <div
+              class="absolute w-[640px] h-[420px] rounded-2xl border-[2px] border-[#1D0245]/40 blur-[3px] rotate-[6deg] translate-x-[-40px]"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="relative py-[100px] px-[60px] bg-white overflow-visible">
+      <div
+        class="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-center gap-[80px] relative"
+      >
+        <!-- Left Side: Image Cluster -->
+        <div class="flex-1 relative h-[500px]">
+          <!-- Image 1 -->
+          <img
+            src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=600&q=80"
+            alt="Students learning"
+            class="absolute top-0 left-[40px] w-[300px] h-[380px] object-cover rounded-2xl shadow-2xl"
+          />
+          <!-- Image 2 -->
+          <img
+            src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=600&q=80"
+            alt="Language exchange"
+            class="absolute bottom-0 left-[180px] w-[280px] h-[340px] object-cover rounded-2xl shadow-2xl"
+          />
+          <!-- Image 3 -->
+          <img
+            src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80"
+            alt="AI conversation"
+            class="absolute top-[80px] right-[30px] w-[260px] h-[320px] object-cover rounded-2xl shadow-2xl"
+          />
+        </div>
+
+        <!-- Right Side: Text Content -->
+        <div class="flex-1">
+          <!-- Section Label -->
+          <h3
+            class="text-[#A21A28] text-lg uppercase font-bold mb-3 tracking-wide"
+          >
+            CỘNG ĐỒNG HỌC NGÔN NGỮ TỐT NHẤT
+          </h3>
+
+          <!-- Divider -->
+          <div class="w-[80px] h-[4px] bg-[#A21A28] mb-6"></div>
+
+          <!-- Title -->
+          <h2
+            class="text-[46px] font-extrabold text-[#111111] leading-[60px] mb-6"
+          >
+            Học, luyện tập và thực hành<br />
+            với ngôn ngữ với AI
+          </h2>
+
+          <!-- Subtitle -->
+          <p class="text-[#676781] text-[18px] leading-[34px] mb-8">
+            TỰ TIN GIAO TIẾP VỚI CỘNG ĐỒNG NGƯỜI BẢN XỨ VÀ NGƯỜI HỌC KHÁC. CÙNG
+            NHAU ĐẪM CHÌM TRONG MÔI TRƯỜNG NGÔN NGỮ THỰC TẾ VÀ CẢI THIỆN KĨ NĂNG
+            NÓI CỦA MÌNH QUA GIAO TIẾP GIỮA NGƯỜI VỚI NGƯỜI VÀ NGƯỜI VỚI AI.
+          </p>
+
+          <!-- List -->
+          <ul class="space-y-5 mb-10">
+            <li class="flex items-start gap-3">
+              <i
+                class="fa-solid fa-check text-[#A21A28] text-[22px] mt-[4px]"
+              ></i>
+              <span class="font-bold text-[#333]">
+                Mô phỏng hội thoại với đa dạng các chủ đề và cấp độ
+              </span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i
+                class="fa-solid fa-check text-[#A21A28] text-[22px] mt-[4px]"
+              ></i>
+              <span class="font-bold text-[#333]">
+                Chatbot, AI hosting và cá nhân hoá lộ trình, theo dõi tiến độ
+                học tập/báo cáo
+              </span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i
+                class="fa-solid fa-check text-[#A21A28] text-[22px] mt-[4px]"
+              ></i>
+              <span class="font-bold text-[#333]">
+                Đề xuất cải thiện, điều chỉnh ngữ pháp và phát âm tức thời bởi
+                Cat Speak
+              </span>
+            </li>
+          </ul>
+
+          <!-- Button -->
+          <button
+            class="bg-[#FAC63C] text-white text-[20px] font-bold py-[14px] px-[34px] rounded-full shadow-lg hover:scale-105 hover:shadow-[0_0_25px_rgba(250,198,60,0.5)] transition-all duration-300"
+          >
+            Tìm hiểu thêm
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section
+      class="mt-5 relative py-16 mb-[80px] rounded-3xl bg-gradient-to-t from-[#FAC63C] via-[#D42A2A] to-[#A21A28] p-[140px] mx-10"
+    >
+      <!-- Text content -->
+      <p
+        class="text-yellow-300 font-semibold text-lg mb-2 tracking-wide z-10 relative"
+      >
+        GÓC HỎI ĐÁP
+      </p>
+      <h2 class="text-5xl font-bold mb-10 text-white z-10 relative">
+        Câu hỏi phổ biến
+      </h2>
+      <!-- Decorative layer -->
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <!-- White rectangle -->
+        <div
+          class="absolute border-[2px] border-[#940006] w-[700px] h-[80px] top-[-50px] right-[160px] rounded-xl"
+        ></div>
+
+        <div
+          class="absolute border-[2px] border-[#940006] border-r-white w-[300px] h-[300px] top-[-25px] right-[-40px] rounded-l-xl"
+        ></div>
+
+        <!-- Grid of Dots -->
+        <div
+          class="absolute top-[-115px] right-[-120px] -translate-x-1/2 grid grid-cols-4 grid-rows-4 gap-[45px]"
+        >
+          <!-- Repeat 16 times -->
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+          <span
+            class="w-[10px] h-[10px] rounded-full bg-white border-[2px] border-[#A21A28]"
+          ></span>
+        </div>
+      </div>
+
+      <!-- FAQ container (relative so it’s above the decorations) -->
+      <div
+        class="relative max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-6 z-10"
+      >
+        <!-- Left Column -->
+        <div class="space-y-6">
+          <div
+            class="w-[600px] border-2 border-white rounded-[2rem] overflow-hidden"
+          >
+            <button
+              class="text-lg w-full flex justify-between items-center px-[30px] py-[40px] bg-transparent text-white faq-toggle"
+            >
+              Tôi kết nối với người cùng level với tôi thế nào?
+              <div
+                class="w-8 h-8 rounded-full flex items-center justify-center bg-yellow-400 faq-icon"
+              >
+                <span class="text-white pb-1 font-bold text-xl">+</span>
+              </div>
+            </button>
+            <div
+              class="faq-content max-h-0 overflow-hidden transition-all duration-300"
+            >
+              <p class="p-4 text-white/80">
+                By the end of the trial lesson, you will be able to determine
+                for yourself whether this kind of online lesson is right for you
+                or not. In our experience, most students appreciate the benefits
+                of online education and decide to study online.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="w-[600px] border-2 border-white rounded-[2rem] overflow-hidden"
+          >
+            <button
+              class="text-lg w-full flex justify-between items-center px-[30px] py-[40px] bg-transparent text-white faq-toggle"
+            >
+              Tôi có thời gian bao lâu để meet?
+              <div
+                class="w-8 h-8 rounded-full flex items-center justify-center bg-yellow-400 faq-icon"
+              >
+                <span class="text-white pb-1 font-bold text-xl">+</span>
+              </div>
+            </button>
+            <div
+              class="faq-content max-h-0 overflow-hidden transition-all duration-300"
+            >
+              <p class="p-4 text-white/80">
+                You will have a set time for your meetings. Each session is
+                typically 30 minutes, allowing enough time for discussion and
+                interaction.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="w-[600px] border-2 border-white rounded-[2rem] overflow-hidden"
+          >
+            <button
+              class="text-lg w-full flex justify-between items-center px-[30px] py-[40px] bg-transparent text-white faq-toggle"
+            >
+              Làm sao tôi kết nối được với nhiều người?
+              <div
+                class="w-8 h-8 rounded-full flex items-center justify-center bg-yellow-400 faq-icon"
+              >
+                <span class="text-white pb-1 font-bold text-xl">+</span>
+              </div>
+            </button>
+            <div
+              class="faq-content max-h-0 overflow-hidden transition-all duration-300"
+            >
+              <p class="p-4 text-white/80">
+                You can join groups or attend online events organized by our
+                platform to connect with multiple people efficiently.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="space-y-6">
+          <div
+            class="w-[600px] border-2 border-white rounded-[2rem] overflow-hidden"
+          >
+            <button
+              class="text-lg w-full flex justify-between items-center px-[30px] py-[40px] bg-transparent text-white faq-toggle"
+            >
+              Tôi phản ánh về người spam tôi như thế nào?
+              <div
+                class="w-8 h-8 rounded-full flex items-center justify-center bg-yellow-400 faq-icon"
+              >
+                <span class="text-white pb-1 font-bold text-xl">+</span>
+              </div>
+            </button>
+            <div
+              class="faq-content max-h-0 overflow-hidden transition-all duration-300"
+            >
+              <p class="p-4 text-white/80">
+                You can report a spam user by clicking the report button on
+                their profile or by submitting feedback through our support
+                form.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="w-[600px] border-2 border-white rounded-[2rem] overflow-hidden"
+          >
+            <button
+              class="text-lg w-full flex justify-between items-center px-[30px] py-[40px] bg-transparent text-white faq-toggle"
+            >
+              Số lượng người trong một group là bao nhiêu?
+              <div
+                class="w-8 h-8 rounded-full flex items-center justify-center bg-yellow-400 faq-icon"
+              >
+                <span class="text-white pb-1 font-bold text-xl">+</span>
+              </div>
+            </button>
+            <div
+              class="faq-content max-h-0 overflow-hidden transition-all duration-300"
+            >
+              <p class="p-4 text-white/80">
+                Each group can host up to 10 people to ensure quality
+                interaction and engagement during the session.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="w-[600px] border-2 border-white rounded-[2rem] overflow-hidden"
+          >
+            <button
+              class="text-lg w-full flex justify-between items-center px-[30px] py-[40px] bg-transparent text-white faq-toggle"
+            >
+              Tôi kết nối với giáo viên ở đâu?
+              <div
+                class="w-8 h-8 rounded-full flex items-center justify-center bg-yellow-400 faq-icon"
+              >
+                <span class="text-white pb-1 font-bold text-xl">+</span>
+              </div>
+            </button>
+            <div
+              class="faq-content max-h-0 overflow-hidden transition-all duration-300"
+            >
+              <p class="p-4 text-white/80">
+                You can find and connect with teachers on their profiles or
+                through the “Connect with Teacher” section in the platform.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const toggles = document.querySelectorAll(".faq-toggle")
+
+      toggles.forEach((toggle) => {
+        toggle.addEventListener("click", () => {
+          const content = toggle.nextElementSibling
+          const icon = toggle.querySelector(".faq-icon span")
+          const isOpen =
+            content.style.maxHeight && content.style.maxHeight !== "0px"
+
+          if (isOpen) {
+            content.style.maxHeight = "0"
+            toggle.querySelector(".faq-icon").classList.remove("bg-white")
+            toggle.querySelector(".faq-icon").classList.add("bg-yellow-400")
+            icon.textContent = "+"
+            icon.classList.remove("text-black") // revert back to white text
+            icon.classList.add("text-white")
+          } else {
+            content.style.maxHeight = content.scrollHeight + "px"
+            toggle.querySelector(".faq-icon").classList.remove("bg-yellow-400")
+            toggle.querySelector(".faq-icon").classList.add("bg-white")
+            icon.textContent = "−"
+            icon.classList.remove("text-white")
+            icon.classList.add("text-black") // minus is black
+          }
+        })
+      })
+    </script>
+
+    <!-- Footer -->
+    <!-- Title -->
+    <h2 class="text-5xl font-bold text-center mb-16">Kết nối với chúng tôi</h2>
+    <footer class="relative">
+      <!-- Background images -->
+      <img
+        src="https://www.shutterstock.com/image-vector/black-silhouettes-grass-flowers-herbs-600nw-1756233809.jpg"
+        alt="Decorative background 1"
+        class="absolute bottom-0 left-0 w-[600px] md:w-[800px] pointer-events-none -z-10"
+      />
+      <img
+        src="https://www.shutterstock.com/image-vector/black-silhouettes-grass-flowers-herbs-600nw-1756233809.jpg"
+        alt="Decorative background 2"
+        class="absolute bottom-0 right-0 w-[600px] md:w-[800px] pointer-events-none -z-10"
+      />
+
+      <!-- Container -->
+      <div
+        class="relative mx-10 rounded-t-3xl bg-gradient-to-b from-[rgba(250,198,60,1)] via-[rgba(212,42,42,0.9)] to-[rgba(162,26,40,1)] text-white pt-[64px] pb-5"
+      >
+        <!-- Social icons – absolute top-right relative to footer -->
+        <div class="absolute top-[-35px] right-[140px] flex gap-[45px]">
+          <!-- Facebook -->
+          <a
+            href="#"
+            class="border w-[70px] h-[70px] bg-white rounded-full flex items-center justify-center shadow-lg text-[#A21A28] text-3xl"
+          >
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <!-- YouTube -->
+          <a
+            href="#"
+            class="border w-[70px] h-[70px] bg-white rounded-full flex items-center justify-center shadow-lg text-[#A21A28] text-3xl"
+          >
+            <i class="fab fa-youtube"></i>
+          </a>
+
+          <!-- Zalo (use Font Awesome’s generic chat icon if no official Zalo) -->
+          <a
+            href="#"
+            class="border w-[70px] h-[70px] bg-white rounded-full flex items-center justify-center shadow-lg text-[#A21A28] text-3xl"
+          >
+            <i class="fas fa-comment"></i>
+          </a>
+        </div>
+
+        <!-- Copyright -->
+        <div
+          class="text-lg bg-white absolute bottom-0 left-1/2 transform -translate-x-1/2 text-center text-[#B4B4C3] font-bold py-5 px-10 rounded-t-3xl"
+        >
+          <p>COPYRIGHT 2025 | CAT SPEAK – LANGUAGE IN HAND</p>
+        </div>
+
+        <div class="px-[200px]">
+          <div class="flex justify-between items-start gap-8">
+            <!-- LEFT – Logo + Community + Languages -->
+            <div class="flex flex-col items-center md:items-start">
+              <h3
+                class="font-semibold text-white drop-shadow-lg mb-6 text-[20px]"
+              >
+                CỘNG ĐỒNG CỦA CHÚNG TÔI
+              </h3>
+              <ul class="font-semibold space-y-2 text-white drop-shadow-lg">
+                <li>Tiếng Việt</li>
+                <li>Tiếng Anh</li>
+                <li>Tiếng Trung</li>
+              </ul>
+            </div>
+
+            <!-- CENTER – Founders / Team (Zig-Zag layout) -->
+            <div
+              class="flex-1 max-w-[485px] flex flex-col items-center text-center"
+            >
+              <h3 class="font-semibold mb-8 text-[20px]">
+                ĐỘI NGŨ FOUNDERS SÁNG LẬP
+              </h3>
+
+              <!-- CEO – left -->
+              <div class="flex items-center gap-5 w-full italic">
+                <img
+                  src="https://unsplash.it/95/95?image=100"
+                  alt="Nguyễn Ngọc Diễm Quỳnh"
+                  class="w-[95px] h-[95px] rounded-full mb-2 object-cover"
+                />
+                <div class="text-left">
+                  <p class="font-medium">Nguyễn Ngọc Diễm Quỳnh</p>
+                  <p class="text-sm">Founder/CEO</p>
+                </div>
+              </div>
+
+              <!-- CSMO – right -->
+              <div class="flex justify-end w-full">
+                <div class="flex items-center gap-5 italic">
+                  <div class="text-right">
+                    <p class="font-medium">Nguyễn Ngọc Gia Hân</p>
+                    <p class="text-sm">CSMO</p>
+                  </div>
+                  <img
+                    src="https://unsplash.it/95/95?image=200"
+                    alt="Nguyễn Ngọc Gia Hân"
+                    class="w-[95px] h-[95px] rounded-full mb-2 object-cover"
+                  />
+                </div>
+              </div>
+
+              <!-- CTO – left -->
+              <div class="flex items-center gap-5 w-full italic">
+                <img
+                  src="https://unsplash.it/95/95?image=300"
+                  alt="Nguyễn Phạm Đăng Quang"
+                  class="w-[95px] h-[95px] rounded-full mb-2 object-cover"
+                />
+                <div class="text-left">
+                  <p class="font-medium">Nguyễn Phạm Đăng Quang</p>
+                  <p class="text-sm">CTO</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT – Contact form + Social icons -->
+            <div class="flex flex-col text-center items-center">
+              <h3 class="font-semibold mb-[56px] text-[20px]">
+                LIÊN LẠC VỚI CHÚNG TÔI !
+              </h3>
+
+              <form class="w-full flex flex-col items-center space-y-[28px]">
+                <!-- Name input -->
+                <input
+                  type="text"
+                  placeholder="Nhập họ và tên"
+                  class="w-[400px] h-[50px] px-[26px] rounded-full text-gray-800 outline-none shadow-md"
+                />
+
+                <!-- Email input -->
+                <input
+                  type="email"
+                  placeholder="Email"
+                  class="w-[400px] h-[50px] px-[26px] rounded-full text-gray-800 outline-none shadow-md"
+                />
+
+                <div class="flex gap-[28px] items-center">
+                  <!-- Subtext -->
+                  <p class="text-white mt-1 mb-2 italic">
+                    <span class="font-bold">Cat Speak</span>
+                    <span class="font-light">
+                      sẽ liên lạc với bạn sớm nhất có thể</span
+                    >
+                  </p>
+
+                  <!-- Submit button with red paper plane icon -->
+                  <button
+                    type="submit"
+                    class="w-[50px] h-[50px] bg-yellow-400 rounded-full flex items-center justify-center shadow-md hover:bg-yellow-300 transition"
+                  >
+                    <i class="fas fa-paper-plane text-red-600 text-lg"></i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Legal links – below all columns, justified left/right -->
+          <div
+            class="mt-16 flex justify-between text-yellow-400 font-semibold flex-wrap"
+          >
+            <div class="flex gap-[70px]">
+              <a href="#" class="hover:underline">Chính sách bảo mật</a>
+              <a href="#" class="hover:underline">Điều khoản dịch vụ</a>
+            </div>
+            <div class="flex gap-[70px]">
+              <a href="#" class="hover:underline"
+                >Chính sách thanh toán và hoàn tiền</a
+              >
+              <a href="#" class="hover:underline">Bản quyền</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
